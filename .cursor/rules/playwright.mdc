@@ -1,0 +1,6 @@
+---
+description: Agentic Playwright starter conventions for page objects, fixtures, and specs
+alwaysApply: true
+---
+
+Follow AGENTS.md. Page objects extend BasePage and are registered on `@/fixtures/app.fixtures`. UI specs import `test` from that fixture. Locator order is getByRole, getByLabel, getByPlaceholder, getByText, then a CSS id. No `page.waitForTimeout`, no XPath, and no `any`.

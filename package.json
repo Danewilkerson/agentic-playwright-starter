@@ -1,0 +1,30 @@
+{
+  "name": "agentic-playwright-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generic Playwright and TypeScript starter with page objects, fixtures, and agent rules.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:all": "playwright test",
+    "test:smoke": "playwright test --grep @smoke --project=chromium",
+    "test:api": "playwright test --project=api",
+    "test:headed": "playwright test --headed --project=chromium",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report reports/html",
+    "typecheck": "tsc --noEmit",
+    "codegen": "playwright codegen",
+    "install:browsers": "playwright install",
+    "skills:sync": "bash scripts/sync-skills.sh"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^24.0.0",
+    "dotenv": "^17.0.0",
+    "typescript": "^5.9.2"
+  }
+}
